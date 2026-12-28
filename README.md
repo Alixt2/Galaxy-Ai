@@ -288,15 +288,14 @@ erişebildiği bir ağ bağlantısı bulunmalıdır.
 
 ## 🖼️ Uygulama Ekran Görüntüleri
 
-<!--
-Ekran görüntülerini screenshots klasörüne ekledikten
-sonra aşağıdaki satırların yorum işaretlerini kaldır.
 
-[Ana Ekran](screenshots/WhatsApp Image 2026-12-28 at 16.10.50 (1).jpeg)
-![Analiz Sonucu](screenshots/prediction.png)
-![Model Performansı](screenshots/performance.png)
-![Karışıklık Matrisi](screenshots/confusion_matrix.png)
--->
+
+[Ana Ekran](screenshots/anaSayfa.jpeg)
+[Analiz Sonucu](screenshots/TestSonucu.jpeg)
+[Model Performansı](screenshots/perfonmansVerileri.jpeg)
+[Karışıklık Matrisi](screenshots/karışıklıkMatrisi.jpeg
+)
+
 
 ## 📋 Model Kartı
 
