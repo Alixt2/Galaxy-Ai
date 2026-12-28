@@ -1,0 +1,20 @@
+# Dataset
+data/datasets/
+*.h5
+*.hdf5
+
+# Library installation files
+libraries/
+*.whl
+
+# Python environment
+astro_env/
+venv/
+.venv/
+
+# Build files
+**/build/
+**/.dart_tool/
+**/.gradle/
+*.apk
+*.aab
