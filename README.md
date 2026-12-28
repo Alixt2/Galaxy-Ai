@@ -290,11 +290,10 @@ erişebildiği bir ağ bağlantısı bulunmalıdır.
 
 
 
-[Ana Ekran](screenshots/anaSayfa.jpeg)
-[Analiz Sonucu](screenshots/TestSonucu.jpeg)
-[Model Performansı](screenshots/perfonmansVerileri.jpeg)
-[Karışıklık Matrisi](screenshots/karışıklıkMatrisi.jpeg
-)
+![Ana Ekran](screenshots/anaSayfa.jpeg)
+![Analiz Sonucu](screenshots/TestSonucu.jpeg)
+![Model Performansı](screenshots/perfonmansVerileri.jpeg)
+![Karışıklık Matrisi](screenshots/karışıklıkMatrisi.jpeg)
 
 
 ## 📋 Model Kartı
